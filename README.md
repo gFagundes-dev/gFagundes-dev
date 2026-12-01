@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.en.md">English</a> · <b>Português</b>
+  <a href="https://github.com/gFagundes-dev/gFagundes-dev/blob/main/README.en.md">English</a> · <b>Português</b>
 </p>
 
 ---
