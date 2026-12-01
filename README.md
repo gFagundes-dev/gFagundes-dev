@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Guilherme Fagundes — Kotlin Multiplatform Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/gFagundes-dev/gFagundes-dev/main/assets/banner.svg" alt="Guilherme Fagundes — Kotlin Multiplatform Developer" width="100%" />
 </p>
 
 <p align="center">
