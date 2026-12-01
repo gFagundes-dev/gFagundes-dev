@@ -12,7 +12,7 @@
 
 Engenheiro de Software formado pela **FATEB** (Faculdade de Ciências e Tecnologias de Birigui), com experiência no desenvolvimento de soluções tecnológicas e aplicações multiplataforma. Atualmente atuo como **Desenvolvedor Mobile na Trovata**, desenvolvendo aplicações para **Android, iOS e Desktop** com **Kotlin Multiplatform (KMP)** e **Compose Multiplatform**, com foco em qualidade de código, escalabilidade e experiência do usuário.
 
-- 💻 Foco em **Kotlin Multiplatform (KMP)**, **Android Native**, **TypeScript**, **Node.js/Fastify** e **PHP**.
+- 💻 Foco em **Kotlin Multiplatform (KMP)**.
 - 🧑‍💻 Arquiteturas **offline-first**, **Clean Architecture**, **Jetpack Compose**, **Compose Multiplatform** e gerenciamento de estado reativo.
 - ⚙️ Automações e pipelines de **CI/CD** com **GitHub Actions** para geração de instaladores desktop multiplataforma (macOS, Linux e Windows), com a JVM embutida.
 - 🌎 **Birigui, São Paulo, Brasil**.
@@ -34,7 +34,6 @@ Engenheiro de Software formado pela **FATEB** (Faculdade de Ciências e Tecnolog
 **Backend**
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
   <img src="https://img.shields.io/badge/Ktor-000000?style=for-the-badge&logo=ktor&logoColor=white" />
