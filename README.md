@@ -2,12 +2,6 @@
   <img src="https://raw.githubusercontent.com/gFagundes-dev/gFagundes-dev/main/assets/banner.svg" alt="Guilherme Fagundes — Kotlin Multiplatform Developer" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/gFagundes-dev/gFagundes-dev/blob/main/README.en.md">English</a> · <b>Português</b>
-</p>
-
----
-
 ## Sobre mim
 
 Engenheiro de Software formado pela **FATEB** (Faculdade de Ciências e Tecnologias de Birigui), com experiência no desenvolvimento de soluções tecnológicas e aplicações multiplataforma. Atualmente atuo como **Desenvolvedor Mobile na Trovata**, desenvolvendo aplicações para **Android, iOS e Desktop** com **Kotlin Multiplatform (KMP)** e **Compose Multiplatform**, com foco em qualidade de código, escalabilidade e experiência do usuário.
